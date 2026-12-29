@@ -1,5 +1,7 @@
 # Read Model Replay
 
+[![Verify on main](https://github.com/Echo-Scorpion/read-model-replay/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Echo-Scorpion/read-model-replay/actions/workflows/ci.yml) · [Apache-2.0](LICENSE)
+
 A refresh can hide a bad page. Two readers can even return the same wrong balance. Read Model Replay checks each reader against an independent expectation at every recorded event, reports the first difference and saves the shortest chronological prefix that reproduces it.
 
 Use the Python library or CLI to check paginated queries, migrations, cached displays and decoded messages. The runtime uses the Python standard library, including SQLite and zlib. The examples are fictional.
@@ -22,6 +24,22 @@ Both commands print the same decision.
 At event 2, the last row of page 1 contains `A.1` instead of `A-1`. The two parts traded places across the page boundary. Both have quantity zero, so totals agree. Event 3 restores the correct order. The [original history](examples/01-crossed-boundary/input.json) has three events and the saved packet needs only two.
 
 **Check the JSON decision.** A valid comparison exits zero for both agreement and a difference. A difference always sets `benchmark_allowed` to `false`. Structural or runtime errors exit nonzero. Existing export directories are refused.
+
+### When order can change
+
+A `bag` comparison ignores page boundaries and ordering but still counts duplicate rows. Run these two cases with the same policy.
+
+```sh
+python -m read_model_replay examples/03-bag-reordered
+python -m read_model_replay examples/04-extra-duplicate
+```
+
+| Case | What changed | Decision | `benchmark_allowed` |
+| --- | --- | --- | --- |
+| [03 · Reordered](examples/03-bag-reordered/input.json) | Four rows move from two pages to one. | [Equal](expected/03-bag-reordered.json) | `true` |
+| [04 · Extra duplicate](examples/04-extra-duplicate/input.json) | The reader returns three copies of `A-1` at quantity `0` instead of two. | [Difference in multiplicity](expected/04-extra-duplicate.json) | `false` |
+
+Use `ordered` when the position itself matters, as in the first example.
 
 ## Install from a checkout
 
@@ -56,7 +74,7 @@ The reader restarted with the new revision but the old quantity. An opening bala
 | Did a correction fix the whole history? | `read-model-review` checks a saved prefix and the correction against unchanged expectations. |
 | Can the JSON and zlib path be timed? | `read-model-benchmark` checks its own workload and withholds timings if any repetition differs. |
 
-The [guide](docs/guide.md) includes a restart demo, a stale display, a shared decoder error and an example where a lost observation prevents localization. The [packet contract](SPEC.md) defines field precedence, missing versus null quantities and coordinates. Browse [12 sample packets](examples/) and their [expected decisions](expected/).
+Follow the [recovery walkthrough](docs/guide.md#recovery-and-display) to reproduce a delayed reply overwriting a balance of 6 with 4. Replay the corrected reader against the same expectations, including the final refresh that hides the defect. The [packet contract](SPEC.md) defines field precedence, missing versus null quantities and coordinates. Browse [12 sample packets](examples/) and their [expected decisions](expected/).
 
 ## Limits
 

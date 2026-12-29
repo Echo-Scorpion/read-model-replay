@@ -4,7 +4,7 @@ The current `main` branch is the maintenance target. There is no separate backpo
 
 ## Report privately
 
-If the repository offers **Security → Report a vulnerability**, use [GitHub's private reporting form](https://github.com/Echo-Scorpion/read-model-replay/security/advisories/new). If the form is unavailable, use an existing private channel with the repository owner. If you have no private channel, request one in a plain issue titled “Private contact requested”. Include no technical details in that issue. Wait for a private channel before sharing the report.
+[Report a vulnerability privately on GitHub](https://github.com/Echo-Scorpion/read-model-replay/security/advisories/new). If the form is unavailable, use an existing private channel with the repository owner. If you have no private channel, request one in an issue titled “Private contact requested”. Include no technical details in that issue. Wait for a private channel before sharing the report.
 
 Send the affected version or commit, operating system, Python version, likely impact and a minimal fictional reproduction privately. Remove account details, credentials, live records and absolute paths. Keep sensitive details out of public issues, pull requests and test logs.
 
