@@ -1,0 +1,12 @@
+{
+  "status": "difference",
+  "checked": 3,
+  "benchmark_allowed": false,
+  "event": "restart",
+  "side": "candidate",
+  "page": 1,
+  "row": 1,
+  "field": "qty",
+  "expected": "6",
+  "actual": "4"
+}

@@ -1,0 +1,44 @@
+{
+  "policy": "ordered",
+  "frames": [
+    {
+      "event": "decode",
+      "truth": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "Z",
+              "qty": "0.00"
+            }
+          ]
+        ]
+      },
+      "reference": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "Z",
+              "qty": "0.00"
+            }
+          ]
+        ]
+      },
+      "candidate": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "Z",
+              "qty": "0"
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

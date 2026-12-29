@@ -1,0 +1,8 @@
+include LICENSE NOTICE README.md SPEC.md SECURITY.md CONTRIBUTING.md
+include app.py verify.py build-requirements.txt
+include docs/guide.md docs/package.md docs/verification.md
+include examples/*/input.json expected/*.json
+include tests/__init__.py tests/test_*.py
+include tools/__init__.py tools/ci.py tools/measure.py tools/package.py
+include validation/__init__.py validation/heldout.py validation/run.py
+global-exclude *.py[cod] __pycache__

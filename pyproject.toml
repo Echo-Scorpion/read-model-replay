@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "read-model-replay"
+version = "0.1.1"
+description = "Find and replay the first incorrect snapshot in a sequence of read-model observations."
+readme = "docs/package.md"
+authors = [{ name = "Echo-Scorpion" }]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.13"
+dependencies = []
+keywords = ["read-model", "replay", "pagination", "regression-testing"]
+classifiers = [
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Repository = "https://github.com/Echo-Scorpion/read-model-replay"
+Documentation = "https://github.com/Echo-Scorpion/read-model-replay/blob/main/docs/guide.md"
+Issues = "https://github.com/Echo-Scorpion/read-model-replay/issues"
+
+[project.scripts]
+read-model-replay = "read_model_replay.cli:main"
+read-model-review = "read_model_replay.review:main"
+read-model-audit = "read_model_replay.audit:main"
+read-model-demo = "read_model_replay.demo:main"
+read-model-benchmark = "read_model_replay.benchmark:main"
+
+[tool.setuptools]
+packages = ["read_model_replay"]
+include-package-data = false
+
+[tool.ruff]
+target-version = "py313"

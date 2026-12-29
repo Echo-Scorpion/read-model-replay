@@ -1,0 +1,12 @@
+{
+  "status": "difference",
+  "checked": 1,
+  "benchmark_allowed": false,
+  "event": "cache",
+  "side": "candidate",
+  "page": null,
+  "row": null,
+  "field": "scope",
+  "expected": "red",
+  "actual": "blue"
+}

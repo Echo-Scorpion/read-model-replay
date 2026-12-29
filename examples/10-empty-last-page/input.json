@@ -1,0 +1,25 @@
+{
+  "policy": "ordered",
+  "frames": [
+    {
+      "event": "empty",
+      "truth": {
+        "scope": "red",
+        "revision": 7,
+        "pages": []
+      },
+      "reference": {
+        "scope": "red",
+        "revision": 7,
+        "pages": []
+      },
+      "candidate": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          []
+        ]
+      }
+    }
+  ]
+}

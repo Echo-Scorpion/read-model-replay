@@ -1,0 +1,72 @@
+{
+  "policy": "bag",
+  "frames": [
+    {
+      "event": "union",
+      "truth": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "A-1",
+              "qty": "0"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            },
+            {
+              "part": "A.1",
+              "qty": "0"
+            }
+          ]
+        ]
+      },
+      "reference": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "A-1",
+              "qty": "0"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            },
+            {
+              "part": "A.1",
+              "qty": "0"
+            }
+          ]
+        ]
+      },
+      "candidate": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "A.1",
+              "qty": "0"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

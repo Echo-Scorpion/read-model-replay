@@ -1,0 +1,248 @@
+{
+  "policy": "ordered",
+  "frames": [
+    {
+      "event": "load",
+      "truth": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "0001",
+              "qty": "4"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            }
+          ],
+          [
+            {
+              "part": "A.1",
+              "qty": "0"
+            },
+            {
+              "part": "Z",
+              "qty": null
+            }
+          ]
+        ]
+      },
+      "reference": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "0001",
+              "qty": "4"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            }
+          ],
+          [
+            {
+              "part": "A.1",
+              "qty": "0"
+            },
+            {
+              "part": "Z",
+              "qty": null
+            }
+          ]
+        ]
+      },
+      "candidate": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "0001",
+              "qty": "4"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            }
+          ],
+          [
+            {
+              "part": "A.1",
+              "qty": "0"
+            },
+            {
+              "part": "Z",
+              "qty": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "event": "index",
+      "truth": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "0001",
+              "qty": "4"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            }
+          ],
+          [
+            {
+              "part": "A.1",
+              "qty": "0"
+            },
+            {
+              "part": "Z",
+              "qty": null
+            }
+          ]
+        ]
+      },
+      "reference": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "0001",
+              "qty": "4"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            }
+          ],
+          [
+            {
+              "part": "A.1",
+              "qty": "0"
+            },
+            {
+              "part": "Z",
+              "qty": null
+            }
+          ]
+        ]
+      },
+      "candidate": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "0001",
+              "qty": "4"
+            },
+            {
+              "part": "A.1",
+              "qty": "0"
+            }
+          ],
+          [
+            {
+              "part": "A-1",
+              "qty": "0"
+            },
+            {
+              "part": "Z",
+              "qty": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "event": "refresh",
+      "truth": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "0001",
+              "qty": "4"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            }
+          ],
+          [
+            {
+              "part": "A.1",
+              "qty": "0"
+            },
+            {
+              "part": "Z",
+              "qty": null
+            }
+          ]
+        ]
+      },
+      "reference": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "0001",
+              "qty": "4"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            }
+          ],
+          [
+            {
+              "part": "A.1",
+              "qty": "0"
+            },
+            {
+              "part": "Z",
+              "qty": null
+            }
+          ]
+        ]
+      },
+      "candidate": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "0001",
+              "qty": "4"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            }
+          ],
+          [
+            {
+              "part": "A.1",
+              "qty": "0"
+            },
+            {
+              "part": "Z",
+              "qty": null
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

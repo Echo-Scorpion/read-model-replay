@@ -1,0 +1,12 @@
+{
+  "status": "difference",
+  "checked": 2,
+  "benchmark_allowed": false,
+  "event": "patch",
+  "side": "candidate",
+  "page": null,
+  "row": null,
+  "field": "revision",
+  "expected": 8,
+  "actual": 7
+}

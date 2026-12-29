@@ -1,0 +1,86 @@
+{
+  "policy": "ordered",
+  "frames": [
+    {
+      "event": "cache",
+      "truth": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "0001",
+              "qty": "4"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            }
+          ],
+          [
+            {
+              "part": "A.1",
+              "qty": "0"
+            },
+            {
+              "part": "Z",
+              "qty": null
+            }
+          ]
+        ]
+      },
+      "reference": {
+        "scope": "red",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "0001",
+              "qty": "4"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            }
+          ],
+          [
+            {
+              "part": "A.1",
+              "qty": "0"
+            },
+            {
+              "part": "Z",
+              "qty": null
+            }
+          ]
+        ]
+      },
+      "candidate": {
+        "scope": "blue",
+        "revision": 7,
+        "pages": [
+          [
+            {
+              "part": "0001",
+              "qty": "4"
+            },
+            {
+              "part": "A-1",
+              "qty": "0"
+            }
+          ],
+          [
+            {
+              "part": "A.1",
+              "qty": "0"
+            },
+            {
+              "part": "Z",
+              "qty": null
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "difference",
+  "checked": 1,
+  "benchmark_allowed": false,
+  "event": "decode",
+  "side": "candidate",
+  "page": 2,
+  "row": 2,
+  "field": "qty",
+  "expected": null,
+  "actual": {
+    "absent": true
+  }
+}

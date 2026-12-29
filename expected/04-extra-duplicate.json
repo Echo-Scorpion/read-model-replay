@@ -1,0 +1,24 @@
+{
+  "status": "difference",
+  "checked": 1,
+  "benchmark_allowed": false,
+  "event": "union",
+  "side": "candidate",
+  "page": null,
+  "row": null,
+  "field": "multiplicity",
+  "expected": {
+    "item": {
+      "part": "A-1",
+      "qty": "0"
+    },
+    "count": 2
+  },
+  "actual": {
+    "item": {
+      "part": "A-1",
+      "qty": "0"
+    },
+    "count": 3
+  }
+}

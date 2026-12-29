@@ -1,0 +1,12 @@
+{
+  "status": "difference",
+  "checked": 1,
+  "benchmark_allowed": false,
+  "event": "change-size",
+  "side": "candidate",
+  "page": 1,
+  "row": null,
+  "field": "row_count",
+  "expected": 2,
+  "actual": 1
+}

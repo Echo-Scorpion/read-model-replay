@@ -1,0 +1,12 @@
+{
+  "status": "difference",
+  "checked": 1,
+  "benchmark_allowed": false,
+  "event": "read",
+  "side": "reference",
+  "page": null,
+  "row": null,
+  "field": "revision",
+  "expected": 8,
+  "actual": 7
+}
