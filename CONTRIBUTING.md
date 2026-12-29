@@ -2,6 +2,8 @@
 
 Small reproductions make comparison rules easier to review. Start with the [packet contract](SPEC.md) and a [worked example](examples/01-crossed-boundary/input.json). For security concerns, follow [private reporting](SECURITY.md).
 
+Follow the [code of conduct](https://github.com/Echo-Scorpion/read-model-replay/blob/main/CODE_OF_CONDUCT.md) in issue discussions and pull request reviews.
+
 ## Before changing a comparison
 
 1. Reduce the problem to a fictional packet. Explain how to derive the right answer independently of the reader under test. Never attach real exports or identifiers.
